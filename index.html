@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahbuba — Qiz bazmi taklifnomasi</title>
+<meta name="description" content="Sizni qiz bazmimizga lutfan taklif etamiz">
+<!-- Havola yuborilganda chiqadigan rasm (Telegram, WhatsApp, Instagram) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taklifnoma">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://suleymankadamov.github.io/taklifnoma/">
+<meta property="og:title" content="Mahbuba — Qiz bazmi">
+<meta property="og:description" content="Sizni qiz bazmimizga lutfan taklif etamiz">
+<meta property="og:image" content="https://suleymankadamov.github.io/taklifnoma/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mahbuba — Qiz bazmi taklifnomasi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://suleymankadamov.github.io/taklifnoma/preview.jpg">
+<meta name="theme-color" content="#3f0d18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#5e1624; --wine-d:#3f0d18; --wine-l:#8a2a3c;
+  --gold:#c9a45c; --gold-l:#f0d79a; --gold-d:#9c7a36;
+  --cream:#efe5d4; --cream-d:#ddcfb6; --ink:#f3e6cc;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --script:'Great Vibes',cursive;
+  --sans:Montserrat,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--wine-d)}
+body{font-family:var(--serif);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.locked{overflow:hidden;height:100svh}
+p{margin:0}
+.velvet{
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(138,42,60,.9) 0%, transparent 55%),
+    radial-gradient(ellipse at 75% 75%, rgba(40,6,14,.9) 0%, transparent 60%),
+    radial-gradient(ellipse at 60% 40%, rgba(110,30,46,.6) 0%, transparent 40%),
+    var(--wine);
+}
+.velvet::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.gold-text{
+  background:linear-gradient(100deg,#9c7a36 0%,#e9c97f 20%,#fff1c9 32%,#c9a45c 45%,#9c7a36 60%,#e9c97f 80%,#c9a45c 100%);
+  background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 6s linear infinite;
+}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+.label{font-family:var(--sans);font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- Gate ---------- */
+#gate{position:fixed;inset:0;z-index:50;display:flex}
+.door{position:relative;width:50%;height:100%;overflow:hidden;transition:transform 1.7s cubic-bezier(.77,0,.18,1)}
+.door.l{box-shadow:inset -18px 0 40px rgba(0,0,0,.45)}
+.door.r{box-shadow:inset 18px 0 40px rgba(0,0,0,.45)}
+.door.l::before,.door.r::before{content:"";position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--gold),transparent);opacity:.7;z-index:2}
+.door.l::before{right:10px}.door.r::before{left:10px}
+body.opened .door.l{transform:translateX(-101%)}
+body.opened .door.r{transform:translateX(101%)}
+.gate-center{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:24px;transition:opacity .6s}
+body.opened .gate-center{opacity:0;pointer-events:none}
+.gate-center .hello{font-size:26px;font-style:italic;color:#ead9b8}
+.seal{
+  position:relative;width:132px;height:132px;border-radius:50%;border:0;cursor:pointer;
+  background:radial-gradient(circle at 35% 30%,#f6dfa0 0%,#c9a45c 40%,#8d6a2c 100%);
+  box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 -6px 14px rgba(0,0,0,.3),inset 0 4px 10px rgba(255,255,255,.35);
+  display:flex;align-items:center;justify-content:center;
+  animation:pulse 2.4s ease-in-out infinite;transition:transform .6s,opacity .6s;
+}
+.seal::before{content:"";position:absolute;inset:10px;border-radius:50%;border:1.5px dashed rgba(90,40,10,.45)}
+.seal span{font-family:var(--script);font-size:74px;line-height:1;color:#5a3510;text-shadow:0 1px 0 rgba(255,240,200,.6);margin-top:6px}
+.seal:focus-visible{outline:2px solid var(--gold-l);outline-offset:6px}
+@keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 0 rgba(201,164,92,.45),inset 0 -6px 14px rgba(0,0,0,.3)}50%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 18px rgba(201,164,92,0),inset 0 -6px 14px rgba(0,0,0,.3)}}
+body.opened .seal{transform:scale(1.5) rotate(20deg);opacity:0}
+.tap{font-family:var(--sans);font-size:11px;letter-spacing:.35em;color:var(--gold);text-transform:uppercase;animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+
+#dust{position:fixed;inset:0;pointer-events:none;z-index:60}
+
+/* ---------- Hero ---------- */
+.page{background:radial-gradient(ellipse at 20% 0%,#f6efe3 0%,var(--cream) 55%,var(--cream-d) 100%);color:var(--wine)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;justify-content:center;padding:clamp(20px,5vw,48px);overflow:hidden}
+.arch{
+  position:relative;width:min(600px,100%);min-height:calc(100svh - 2*clamp(20px,5vw,48px));
+  border-radius:320px 320px 18px 18px;overflow:hidden;
+  box-shadow:inset 0 0 120px rgba(20,0,5,.55),0 0 0 1.5px var(--gold),0 0 0 9px var(--cream),0 0 0 10.5px var(--gold),0 30px 60px rgba(63,13,24,.25);
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:clamp(110px,22vw,150px) clamp(22px,6vw,56px) 40px;color:var(--ink);
+}
+.arch > *{position:relative;z-index:1}
+.sprig{position:absolute;z-index:4;pointer-events:none;width:clamp(150px,34vw,260px);height:auto}
+.sprig.tl{left:-8px;top:-6px}
+.sprig.br{right:-10px;bottom:-10px;transform:rotate(180deg);width:clamp(120px,26vw,210px)}
+.sprig path,.sprig circle{stroke-dasharray:700;stroke-dashoffset:700}
+body.opened .sprig path,body.opened .sprig circle{animation:draw 3.2s ease forwards .9s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.line{width:0;height:1px;background:var(--gold);margin:20px auto 30px;transition:width 1.4s ease 1.4s}
+body.opened .line{width:110px}
+.greet{font-size:clamp(22px,5.4vw,28px);font-style:italic;color:#ead9b8}
+.invite{margin-top:16px;font-size:clamp(19px,4.6vw,24px);line-height:1.55;color:#e7d6b6;max-width:30ch}
+.name{margin-top:clamp(28px,6vw,44px);font-family:var(--script);font-size:clamp(78px,21vw,124px);line-height:1.05;padding:0 .15em}
+.event{margin-top:10px;font-family:var(--sans);font-size:clamp(13px,3.4vw,16px);letter-spacing:.55em;padding-left:.55em;color:var(--gold-l)}
+.diamond{display:flex;align-items:center;gap:12px;margin:clamp(28px,6vw,40px) 0}
+.diamond i{display:block;width:70px;height:1px;background:var(--gold)}
+.diamond b{display:block;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.fact{display:flex;flex-direction:column;align-items:center;gap:8px}
+.fact svg{width:clamp(38px,9vw,50px);height:auto}
+.fact .label{font-size:10px;letter-spacing:.3em}
+.fact strong{font-weight:600;font-size:clamp(17px,4.4vw,24px);line-height:1.2;color:var(--ink)}
+.scroll{margin-top:auto;padding-top:34px;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.35em;text-transform:uppercase;text-decoration:none}
+.scroll svg{animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- Sections ---------- */
+section.block{padding:clamp(70px,14vw,110px) 24px;text-align:center;position:relative}
+.block h2{margin:14px 0 0;font-family:var(--script);font-weight:400;font-size:clamp(52px,13vw,72px);line-height:1.1}
+.count-wrap{color:var(--ink);overflow:hidden}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,3vw,18px);max-width:520px;margin:36px auto 0}
+.cell{border:1px solid rgba(201,164,92,.6);border-radius:14px;padding:18px 4px 14px;background:rgba(0,0,0,.12);backdrop-filter:blur(2px)}
+.cell b{display:block;font-weight:500;font-size:clamp(34px,9vw,52px);line-height:1;color:var(--gold-l);font-variant-numeric:tabular-nums}
+.cell span{display:block;margin-top:8px;font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.count-note{margin-top:26px;font-size:22px;font-style:italic;color:#ead9b8}
+
+.place{max-width:520px;margin:34px auto 0;padding:34px 24px;border:1px solid var(--gold);border-radius:200px 200px 16px 16px;background:rgba(255,255,255,.35)}
+.place .venue{font-size:clamp(28px,7vw,36px);font-weight:600;color:var(--wine)}
+.place .addr{margin-top:8px;font-size:20px;color:#6b1d2f}
+.place .when{margin-top:18px;font-size:22px;font-style:italic;color:#6b1d2f}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid var(--wine);transition:transform .2s,background .2s,color .2s}
+.btn.solid{background:var(--wine);color:var(--gold-l)}
+.btn.ghost{background:transparent;color:var(--wine)}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid:hover{background:var(--wine-d)}
+.btn.ghost:hover{background:var(--wine);color:var(--gold-l)}
+
+.closing{color:var(--ink);padding-bottom:60px}
+.closing .big{font-family:var(--script);font-size:clamp(46px,12vw,66px);line-height:1.15}
+.closing .fam{margin-top:22px;font-size:22px;font-style:italic;color:#ead9b8}
+.credit{margin-top:70px;display:inline-flex;flex-direction:column;align-items:center;gap:6px;color:rgba(240,215,154,.7);font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;text-decoration:none}
+.credit strong{font-family:var(--serif);font-size:17px;letter-spacing:.05em;text-transform:none;font-weight:500;color:var(--gold-l)}
+.credit:hover strong{text-decoration:underline}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .sprig path,.sprig circle{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- ===== Darvoza (ochilish ekrani) ===== -->
+<div id="gate" aria-hidden="false">
+  <div class="door l velvet"></div>
+  <div class="door r velvet"></div>
+  <div class="gate-center">
+    <p class="label">Taklifnoma</p>
+    <p class="hello">Aziz va qadrli mehmonimiz</p>
+    <button class="seal" id="openBtn" aria-label="Taklifnomani ochish"><span>M</span></button>
+    <p class="tap">Ochish uchun bosing</p>
+  </div>
+</div>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<main class="page">
+  <!-- ===== 1. Ravoq ===== -->
+  <section class="hero">
+    <div class="arch velvet">
+      <p class="label rv" data-d="1.3">Taklifnoma</p>
+      <div class="line"></div>
+      <p class="greet rv" data-d="1.6">Aziz va qadrli mehmonimiz!</p>
+      <p class="invite rv" data-d="1.8">Sizni qizimizning qiz bazmiga bagʻishlangan tantanali oqshomimizga lutfan taklif etamiz</p>
+      <p class="name gold-text rv" data-d="2.2">Mahbuba</p>
+      <p class="event rv" data-d="2.5">QIZ BAZMI</p>
+      <div class="diamond rv" data-d="2.7" aria-hidden="true"><i></i><b></b><i></i></div>
+      <div class="facts rv" data-d="2.9">
+        <div class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d8b56a" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12h4.5"/></svg>
+          <span class="label">Vaqti</span><strong data-f="soat"></strong>
+        </div>
+        <div class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d8b56a" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>
+          <span class="label">Sanasi</span><strong data-f="sanaQisqa"></strong>
+        </div>
+        <div class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d8b56a" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.4"/></svg>
+          <span class="label">Manzil</span><strong data-f="joy"></strong>
+        </div>
+      </div>
+      <a class="scroll rv" data-d="3.3" href="#vaqt">
+        Batafsil
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </div>
+
+    <svg class="sprig tl" viewBox="0 0 300 520" fill="none" stroke="#b8924a" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+      <path d="M30 10 C 90 120, 120 260, 70 510"/>
+      <path d="M62 70 C 120 50, 170 70, 190 110 C 140 120, 95 105, 62 70 Z" fill="rgba(201,164,92,.18)"/>
+      <path d="M85 160 C 150 150, 205 180, 220 225 C 165 230, 115 210, 85 160 Z" fill="rgba(201,164,92,.18)"/>
+      <path d="M96 260 C 40 240, 10 260, 0 300 C 45 305, 80 290, 96 260 Z" fill="rgba(201,164,92,.18)"/>
+      <path d="M95 330 C 150 330, 190 360, 200 400 C 150 405, 110 380, 95 330 Z" fill="rgba(201,164,92,.18)"/>
+      <circle cx="190" cy="110" r="5" fill="#c9a45c"/><circle cx="220" cy="225" r="5" fill="#c9a45c"/><circle cx="200" cy="400" r="5" fill="#c9a45c"/>
+    </svg>
+    <svg class="sprig br" viewBox="0 0 300 520" fill="none" stroke="#b8924a" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+      <path d="M30 10 C 90 120, 120 260, 70 510"/>
+      <path d="M62 70 C 120 50, 170 70, 190 110 C 140 120, 95 105, 62 70 Z" fill="rgba(201,164,92,.18)"/>
+      <path d="M85 160 C 150 150, 205 180, 220 225 C 165 230, 115 210, 85 160 Z" fill="rgba(201,164,92,.18)"/>
+      <path d="M95 330 C 150 330, 190 360, 200 400 C 150 405, 110 380, 95 330 Z" fill="rgba(201,164,92,.18)"/>
+      <circle cx="190" cy="110" r="5" fill="#c9a45c"/><circle cx="220" cy="225" r="5" fill="#c9a45c"/>
+    </svg>
+  </section>
+
+  <!-- ===== 2. Ortga sanoq ===== -->
+  <section class="block count-wrap velvet" id="vaqt">
+    <p class="label rv">Bazmgacha qoldi</p>
+    <h2 class="gold-text rv">Kutamiz</h2>
+    <div class="count rv" role="timer" aria-live="off">
+      <div class="cell"><b id="cD">00</b><span>Kun</span></div>
+      <div class="cell"><b id="cH">00</b><span>Soat</span></div>
+      <div class="cell"><b id="cM">00</b><span>Daqiqa</span></div>
+      <div class="cell"><b id="cS">00</b><span>Soniya</span></div>
+    </div>
+    <p class="count-note rv" data-f="sanaToliq"></p>
+  </section>
+
+  <!-- ===== 3. Manzil ===== -->
+  <section class="block" id="manzil">
+    <p class="label rv" style="color:var(--gold-d)">Bazm boʻladigan joy</p>
+    <h2 class="rv" style="color:var(--wine)">Manzil</h2>
+    <div class="place rv">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#9c7a36" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.4"/></svg>
+      <p class="venue" data-f="joy"></p>
+      <p class="addr" data-f="manzil"></p>
+      <p class="when" data-f="vaqtToliq"></p>
+      <div class="btns">
+        <a class="btn solid" id="mapBtn" href="#" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>
+          Xaritada ochish
+        </a>
+        <button class="btn ghost" id="calBtn" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 13v4M10 15h4"/></svg>
+          Kalendarga qoʻshish
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. Yakun ===== -->
+  <section class="block closing velvet">
+    <p class="big gold-text rv">Sizni intiqlik bilan kutamiz!</p>
+    <p class="fam rv" data-f="oilaQator"></p>
+    <a class="credit rv" href="https://instagram.com/sul1w77" target="_blank" rel="noopener">
+      Taklifnoma muallifi
+      <strong>Suleyman Kadamov · @sul1w77</strong>
+    </a>
+  </section>
+</main>
+
+<script>
+/* ============================================================
+   FAQAT SHU YERNI TOʻLDIRING  (bilinmagani null qolsin)
+   ============================================================ */
+const TAKLIF = {
+  sana:   '2026-12-12T18:00:00+03:00',
+  soat:   '18:00',
+  joy:    'Asr toʻyxonasi',
+  manzil: null,            // kerak boʻlsa: 'Istanbul, Fatih, ...'
+  xarita: null,            // Google Maps havolasi
+  oila:   'Kenjaevlar'
+};
+/* ============================================================ */
+
+const OYLAR=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
+const KUNLAR=['yakshanba','dushanba','seshanba','chorshanba','payshanba','juma','shanba'];
+const d = TAKLIF.sana ? new Date(TAKLIF.sana) : null;
+const pad = n => String(n).padStart(2,'0');
+const F = {
+  soat: TAKLIF.soat || '[Soat]',
+  sanaQisqa: d ? `${pad(d.getDate())}.${pad(d.getMonth()+1)}.${d.getFullYear()}` : '[Sana]',
+  sanaToliq: d ? `${d.getDate()}-${OYLAR[d.getMonth()]}, ${KUNLAR[d.getDay()]}` : 'Sana tez orada maʼlum qilinadi',
+  vaqtToliq: d ? `${d.getDate()}-${OYLAR[d.getMonth()]}, soat ${TAKLIF.soat}` : `[Sana], soat ${TAKLIF.soat}`,
+  joy: TAKLIF.joy || '[Toʻyxona nomi]',
+  manzil: TAKLIF.manzil || '',
+  oilaQator: `Hurmat bilan, ${TAKLIF.oila || '[Familiya]'} oilasi`
+};
+document.querySelectorAll('[data-f]').forEach(el => { el.textContent = F[el.dataset.f]; if(!F[el.dataset.f]) el.remove(); });
+
+const mapBtn = document.getElementById('mapBtn');
+if(TAKLIF.xarita) mapBtn.href = TAKLIF.xarita; else mapBtn.remove();
+
+/* --- ortga sanoq --- */
+function tick(){
+  if(!d) return;
+  let s = Math.max(0, Math.floor((d - Date.now())/1000));
+  const D=Math.floor(s/86400); s%=86400;
+  const H=Math.floor(s/3600); s%=3600;
+  const M=Math.floor(s/60), S=s%60;
+  cD.textContent=pad(D); cH.textContent=pad(H); cM.textContent=pad(M); cS.textContent=pad(S);
+}
+tick(); setInterval(tick,1000);
+
+/* --- kalendar (.ics) --- */
+document.getElementById('calBtn').addEventListener('click', () => {
+  if(!d){ alertBox('Sana hali belgilanmagan'); return; }
+  const z = t => t.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  const end = new Date(d.getTime() + 4*3600*1000);
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Taklifnoma//UZ','BEGIN:VEVENT',
+    'UID:'+Date.now()+'@taklifnoma','DTSTAMP:'+z(new Date()),'DTSTART:'+z(d),'DTEND:'+z(end),
+    'SUMMARY:Mahbuba — Qiz bazmi','LOCATION:'+[F.joy,F.manzil].filter(Boolean).join(', '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+  a.download = 'qiz-bazmi.ics'; a.click();
+});
+function alertBox(msg){
+  const b = document.getElementById('calBtn'); const old = b.innerHTML;
+  b.textContent = msg; setTimeout(()=>b.innerHTML=old, 1800);
+}
+
+/* --- koʻrinishda paydo boʻlish --- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+}), {threshold:.15});
+document.querySelectorAll('.rv').forEach(el => {
+  if(el.dataset.d){ el.style.transitionDelay = el.dataset.d + 's'; }
+  else io.observe(el);
+});
+
+/* --- oltin changlar --- */
+const cv = document.getElementById('dust'), cx = cv.getContext('2d');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,parts=[];
+function size(){ const r=devicePixelRatio||1; W=innerWidth; H=innerHeight; cv.width=W*r; cv.height=H*r; cx.setTransform(r,0,0,r,0,0); }
+size(); addEventListener('resize', size);
+function mk(burst){
+  const a=Math.random()*Math.PI*2, sp=burst? 2+Math.random()*6 : .15+Math.random()*.35;
+  return { x: burst? W/2 : Math.random()*W, y: burst? H/2 : Math.random()*H,
+    vx: burst? Math.cos(a)*sp : (Math.random()-.5)*.2, vy: burst? Math.sin(a)*sp : -sp,
+    r: .6+Math.random()*2.2, life: burst? 120+Math.random()*80 : Infinity, t:0, tw: Math.random()*6 };
+}
+for(let i=0;i<38;i++) parts.push(mk(false));
+function loop(){
+  cx.clearRect(0,0,W,H);
+  parts = parts.filter(p => p.t < p.life);
+  for(const p of parts){
+    p.t++; p.x+=p.vx; p.y+=p.vy;
+    if(p.life!==Infinity){ p.vx*=.97; p.vy=p.vy*.97+.03; }
+    else if(p.y<-10){ p.y=H+10; p.x=Math.random()*W; }
+    const fade = p.life===Infinity ? 1 : 1 - p.t/p.life;
+    const a = (.35 + .35*Math.sin(p.t*.05 + p.tw)) * fade;
+    cx.beginPath(); cx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    cx.fillStyle = `rgba(240,215,154,${a})`; cx.shadowColor='rgba(240,200,120,.9)'; cx.shadowBlur=8; cx.fill();
+  }
+  requestAnimationFrame(loop);
+}
+if(!reduce) loop();
+
+/* --- darvozani ochish --- */
+document.getElementById('openBtn').addEventListener('click', () => {
+  document.body.classList.add('opened');
+  if(!reduce) for(let i=0;i<90;i++) parts.push(mk(true));
+  document.querySelectorAll('.hero .rv').forEach(el => el.classList.add('in'));
+  setTimeout(() => {
+    document.getElementById('gate').remove();
+    document.body.classList.remove('locked');
+  }, 1800);
+});
+</script>
+</body>
+</html>
